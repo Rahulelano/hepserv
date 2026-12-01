@@ -1,0 +1,15 @@
+<svg viewBox="0 0 130 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="4" width="126" height="32" rx="6" fill="#005A9C" />
+  <text
+    x="65"
+    y="27"
+    text-anchor="middle"
+    fill="white"
+    font-family="Arial, sans-serif"
+    font-weight="900"
+    font-size="20"
+    letter-spacing="2.5"
+  >
+    BAJAJ
+  </text>
+</svg>

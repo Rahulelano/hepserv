@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" fill="none">
+  <!-- O-General Icon: Ring with Red Center -->
+  <circle cx="18" cy="20" r="13" stroke="#231F20" stroke-width="3" fill="none" />
+  <circle cx="18" cy="20" r="6.5" fill="#ED1C24" />
+  <!-- GENERAL / O-GENERAL Wordmark -->
+  <text x="38" y="27" fill="#231F20" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="20" letter-spacing="1.5">GENERAL</text>
+</svg>

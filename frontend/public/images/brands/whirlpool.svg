@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 44" fill="none">
+  <!-- Whirlpool Oval Ring -->
+  <ellipse cx="80" cy="22" rx="74" ry="18" stroke="#EDB630" stroke-width="2.5" fill="none" transform="rotate(-5 80 22)" />
+  <!-- Whirlpool Wordmark -->
+  <text x="80" y="29" text-anchor="middle" fill="#002D62" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="24" letter-spacing="0.5">Whirlpool</text>
+</svg>
